@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Coffee - Unko Koffee</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">
+            <i class="fas fa-mug-hot"></i>
+            Unko Koffee
+          </a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="orderonline.html" class="active">Order</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-counter">0</span>
+            </li>
+          </ul>
+          <div class="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Place Your Order</h1>
+        <div class="breadcrumb">
+          <a href="menu.html">Menu</a>
+          <span><i class="fas fa-chevron-left"></i></span>
+          <a href="orderonline.html">Order</a>
+        </div>
+        <br />
+        <p>Select your favorite items and customize your order</p>
+      </div>
+    </section>
+
+    <!-- Main Order Section -->
+    <div class="container">
+      <div class="order-layout">
+        <!-- Customer Information Form -->
+        <div class="customer-info">
+          <h2><i class="fas fa-user"></i> Customer Information</h2>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input
+                type="text"
+                id="fullName"
+                class="form-control"
+                placeholder="John Doe"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="phone"
+                class="form-control"
+                placeholder="+255 7XX XXX XXX"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="john@example.com"
+              />
+            </div>
+            <div class="form-group">
+              <label for="tableNumber">Table Number (if in cafe)</label>
+              <input
+                type="text"
+                id="tableNumber"
+                class="form-control"
+                placeholder="e.g., Table 5"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="deliveryAddress">Delivery Address (if delivery)</label>
+            <input
+              type="text"
+              id="deliveryAddress"
+              class="form-control"
+              placeholder="Street, City, Area"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="orderType">Order Type *</label>
+            <select id="orderType" class="form-control" required>
+              <option value="">Select order type</option>
+              <option value="pickup">Pickup at Cafe</option>
+              <option value="delivery">Delivery</option>
+              <option value="dine-in">Dine In</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="specialInstructions">Special Instructions</label>
+            <textarea
+              id="specialInstructions"
+              class="form-control"
+              placeholder="Any special requests or dietary restrictions?"
+            ></textarea>
+          </div>
+
+          <!-- Left Column: Menu Items -->
+          <div class="menu-section">
+            <!-- Category Navigation -->
+            <div class="order-categories">
+              <button class="order-category-btn active" data-category="coffee">
+                <i class="fas fa-coffee"></i>
+                Coffee
+              </button>
+              <button class="order-category-btn" data-category="desserts">
+                <i class="fas fa-ice-cream"></i>
+                Desserts
+              </button>
+              <button class="order-category-btn" data-category="extras">
+                <i class="fas fa-utensils"></i>
+                Extra Menu
+              </button>
+            </div>
+
+            <!-- Coffee Items -->
+            <div class="menu-items-grid" id="coffeeItems">
+              <div
+                class="order-item"
+                data-id="1"
+                data-category="coffee"
+                data-price="8000"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Espresso"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Espresso</h3>
+                    <div class="item-price">
+                      TZS <span class="price">8,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Strong and bold espresso shot, extracted to perfection.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="2"
+                data-category="coffee"
+                data-price="10500"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Cappuccino"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Cappuccino</h3>
+                    <div class="item-price">
+                      TZS <span class="price">10,500</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Perfect balance of espresso, steamed milk, and foam.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="3"
+                data-category="coffee"
+                data-price="12000"
+              >
+                <div class="item-img">
+                  <img
+                    src="image/jeanie-de-klerk-hmLY7GiNFyE-unsplash.jpg"
+                    alt="Vanilla Latte"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Vanilla Latte</h3>
+                    <div class="item-price">
+                      TZS <span class="price">12,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Smooth espresso with steamed milk and vanilla syrup.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="4"
+                data-category="coffee"
+                data-price="13000"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Chocolate Mocha"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Chocolate Mocha</h3>
+                    <div class="item-price">
+                      TZS <span class="price">13,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Rich chocolate mixed with espresso and steamed milk.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Desserts Items -->
+            <div
+              class="menu-items-grid"
+              id="dessertsItems"
+              style="display: none"
+            >
+              <div
+                class="order-item"
+                data-id="5"
+                data-category="desserts"
+                data-price="8500"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Butter Croissant"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Butter Croissant</h3>
+                    <div class="item-price">
+                      TZS <span class="price">8,500</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Flaky, buttery layers baked to golden perfection.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="6"
+                data-category="desserts"
+                data-price="15000"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Chocolate Lava Cake"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Chocolate Lava Cake</h3>
+                    <div class="item-price">
+                      TZS <span class="price">15,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Rich chocolate cake with a molten center.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="7"
+                data-category="desserts"
+                data-price="7500"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Chocolate Brownie"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Chocolate Brownie</h3>
+                    <div class="item-price">
+                      TZS <span class="price">7,500</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Rich, fudgy chocolate brownie with walnuts.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="8"
+                data-category="desserts"
+                data-price="14000"
+              >
+                <div class="item-img">
+                  <img
+                    src="image/imad-786-yrpALsFWiaM-unsplash.jpg"
+                    alt="Fruit Tart"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Mixed Fruit Tart</h3>
+                    <div class="item-price">
+                      TZS <span class="price">14,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Buttery pastry crust filled with vanilla custard and fruits.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Extra Menu Items -->
+            <div class="menu-items-grid" id="extrasItems" style="display: none">
+              <div
+                class="order-item"
+                data-id="9"
+                data-category="extras"
+                data-price="7500"
+              >
+                <div class="item-img">
+                  <img
+                    src="image/mateusz-feliksik-TmOGarNOGFs-unsplash.jpg"
+                    alt="Orange Juice"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Fresh Orange Juice</h3>
+                    <div class="item-price">
+                      TZS <span class="price">7,500</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Made fresh daily from premium oranges.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="10"
+                data-category="extras"
+                data-price="6000"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Artisanal Soda"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Artisanal Soda</h3>
+                    <div class="item-price">
+                      TZS <span class="price">6,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">Handcrafted soda in unique flavors.</p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="11"
+                data-category="extras"
+                data-price="8000"
+              >
+                <div class="item-img">
+                  <img
+                    src="image/caglar-araz-n_tX6yYBVjc-unsplash.jpg"
+                    alt="Passion Fruit Juice"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Passion Fruit Juice</h3>
+                    <div class="item-price">
+                      TZS <span class="price">8,000</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Fresh passion fruit juice with perfect balance.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="order-item"
+                data-id="12"
+                data-category="extras"
+                data-price="9500"
+              >
+                <div class="item-img">
+                  <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="French Fries"
+                  />
+                </div>
+                <div class="item-content">
+                  <div class="item-header">
+                    <h3 class="item-name">Crispy French Fries</h3>
+                    <div class="item-price">
+                      TZS <span class="price">9,500</span>
+                    </div>
+                  </div>
+                  <p class="item-desc">
+                    Golden crispy french fries with ketchup.
+                  </p>
+                  <div class="item-actions">
+                    <div class="quantity-controls">
+                      <button class="qty-btn minus">
+                        <i class="fas fa-minus"></i>
+                      </button>
+                      <span class="qty-display">1</span>
+                      <button class="qty-btn plus">
+                        <i class="fas fa-plus"></i>
+                      </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                      <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Cart & Checkout -->
+          <div class="cart-sidebar">
+            <div class="cart-header">
+              <h2><i class="fas fa-shopping-cart"></i> Your Order</h2>
+              <button class="btn btn-outline" id="clearCart">
+                <i class="fas fa-trash"></i> Clear All
+              </button>
+            </div>
+
+            <div class="cart-items" id="cartItems">
+              <!-- Cart items will be dynamically added here -->
+              <div class="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+                <p>Add items from the menu</p>
+              </div>
+            </div>
+
+            <div class="cart-total">
+              <div class="total-row">
+                <span>Subtotal:</span>
+                <span class="total-amount"
+                  >TZS <span id="subtotal">0</span></span
+                >
+              </div>
+              <div class="total-row">
+                <span>Service Charge:</span>
+                <span>TZS <span id="serviceCharge">0</span></span>
+              </div>
+              <div class="total-row">
+                <span><strong>Total:</strong></span>
+                <strong class="total-amount"
+                  >TZS <span id="totalAmount">0</span></strong
+                >
+              </div>
+            </div>
+
+            <div class="payment-methods">
+              <div class="payment-method">
+                <label class="payment-option" for="cash">
+                  <input
+                    type="radio"
+                    id="cash"
+                    name="payment"
+                    value="cash"
+                    checked
+                  />
+                  <i class="fas fa-money-bill-wave"></i>
+                  <div>
+                    <strong>Cash on Delivery</strong>
+                    <small>Pay when you receive</small>
+                  </div>
+                </label>
+              </div>
+              <div class="payment-method">
+                <label class="payment-option" for="card">
+                  <input type="radio" id="card" name="payment" value="card" />
+                  <i class="fas fa-credit-card"></i>
+                  <div>
+                    <strong>Card Payment</strong>
+                    <small>Pay with card</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="order-actions">
+              <button class="btn btn-outline" id="updateCart">
+                <i class="fas fa-sync"></i> Update Cart
+              </button>
+              <button class="btn" id="placeOrder">
+                <i class="fas fa-check-circle"></i> Place Order
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+      <div class="success-modal">
+        <div class="success-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for your order. We're preparing it with care.</p>
+
+        <div class="order-details">
+          <div class="order-number">
+            Order #: <span id="orderNumber">TZ-2026-001</span>
+          </div>
+          <div class="order-summary-item">
+            <span>Total Amount:</span>
+            <strong>TZS <span id="modalTotal">0</span></strong>
+          </div>
+          <div class="order-summary-item">
+            <span>Estimated Time:</span>
+            <strong>15-20 minutes</strong>
+          </div>
+          <div class="order-summary-item">
+            <span>Order Type:</span>
+            <strong id="modalOrderType">Pickup</strong>
+          </div>
+        </div>
+
+        <p>You will receive an SMS confirmation shortly.</p>
+        <p style="margin-top: 20px">
+          <a href="home.html" class="btn" style="margin-right: 10px"
+            >Return to Home</a
+          >
+
+          <button class="btn btn-outline" id="printReceipt">
+            <i class="fas fa-print"></i> Print Receipt
+          </button>
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Unko Koffee</h3>
+            <p>
+              Premium coffee experience since 2015. We're passionate about
+              bringing you the finest coffee from around the world.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Dar es Salaam, Citymall</p>
+            <p><i class="fas fa-phone"></i> +255 675 060 679</p>
+            <p><i class="fas fa-clock"></i> Open Daily: 7 AM - 10 PM</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2026 Unko Koffee. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Link to external JavaScript -->
+    <script src="order.js"></script>
+  </body>
+</html>

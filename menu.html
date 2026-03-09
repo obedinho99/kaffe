@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Unko Koffee</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">
+            <i class="fas fa-mug-hot"></i>
+            Unko Koffee
+          </a>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="orderonline.html">Order</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div class="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Our Menu</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span><i class="fas fa-chevron-right"></i></span>
+          <a href="menu.html">Menu</a>
+          <span><i class="fas fa-chevron-right"></i></span>
+          <a href="orderonline.html">Order</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section class="menu-nav">
+      <div class="container">
+        <div class="menu-categories">
+          <button class="category-btn active" data-category="coffees">
+            <i class="fas fa-coffee"></i>
+            Coffees
+          </button>
+          <button class="category-btn" data-category="desserts">
+            <i class="fas fa-ice-cream"></i>
+            Desserts
+          </button>
+          <button class="category-btn" data-category="extras">
+            <i class="fas fa-utensils"></i>
+            Extra Menu
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffees Section -->
+    <section class="menu-section active" id="coffees">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Coffee</h2>
+          <p class="section-subtitle">Our Coffee Selection</p>
+        </div>
+        <p class="section-subtitle">
+          It is crafted from high-quality ingredients and the finest coffee from
+          around the world. Each cup has a story of quality and passion.
+        </p>
+
+        <div class="coffee-types">
+          <div class="coffee-type">
+            <div class="coffee-icon">
+              <i class="fas fa-fire"></i>
+            </div>
+            <h4>Hot Brews</h4>
+          </div>
+          <div class="coffee-type">
+            <div class="coffee-icon">
+              <i class="fas fa-snowflake"></i>
+            </div>
+            <h4>Iced Drinks</h4>
+          </div>
+          <div class="coffee-type">
+            <div class="coffee-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Specialty Brews</h4>
+          </div>
+          <div class="coffee-type">
+            <div class="coffee-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h4>Dairy-Free Options</h4>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Espresso -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Espresso"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Espresso</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">8,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">hot</span>
+                <span class="menu-tag popular">Prefered</span>
+              </div>
+              <p class="menu-desc">
+                Our signature strong and bold espresso shot, extracted to
+                perfection with rich crema.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">5 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cappuccino -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/nick-fewings-UJjgRJAbDkc-unsplash.jpg"
+                alt="Cappuccino"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Cappuccino</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">10,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">hot</span>
+                <span class="menu-tag popular">Best Seller</span>
+              </div>
+              <p class="menu-desc">
+                Perfect balance of espresso, steamed milk, and a thick layer of
+                microfoam.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">120 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Latte -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/jeanie-de-klerk-hmLY7GiNFyE-unsplash.jpg"
+                alt="Latte"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Vanilla Latte</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">12,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Hot/Iced</span>
+                <span class="menu-tag new">New</span>
+              </div>
+              <p class="menu-desc">
+                Smooth espresso with steamed milk and vanilla syrup, finished
+                with light foam.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">180 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mocha -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Mocha"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Chocolate Mocha</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">13,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Hot/Iced</span>
+              </div>
+              <p class="menu-desc">
+                Rich chocolate mixed with espresso and steamed milk, topped with
+                whipped cream.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">250 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cold Brew -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/nguyen-tong-hai-van-Q1ImlWMxOIM-unsplash.jpg"
+                alt="Cold Brew"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Cold Brew</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">11,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Iced</span>
+                <span class="menu-tag popular">Summer Favorite</span>
+              </div>
+              <p class="menu-desc">
+                Slow-steeped for 18 hours for a smooth, less acidic coffee
+                experience served over ice.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">15 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Americano -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/kimia-kazemi-_ba9emt9AoU-unsplash.jpg"
+                alt="Americano"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Americano</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">9,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Hot/Iced</span>
+              </div>
+              <p class="menu-desc">
+                Rich espresso shots topped with hot water to create a light
+                layer of crema.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">10 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desserts Section -->
+    <section class="menu-section" id="desserts">
+      <div class="container">
+        <div class="section-title">
+          <h2>Desserts & Pastries</h2>
+        </div>
+        <p class="section-subtitle">
+          Perfect companions for your coffee. Freshly baked daily with premium
+          ingredients.
+        </p>
+
+        <div class="menu-grid">
+          <!-- Croissant -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Croissant"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Butter Croissant</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">8,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag popular">Fresh Daily</span>
+              </div>
+              <p class="menu-desc">
+                Flaky, buttery layers baked to golden perfection. Perfect with
+                any coffee.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">270 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chocolate Cake -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Chocolate Cake"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Chocolate Lava Cake</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">15,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Warm Serve</span>
+                <span class="menu-tag popular">Customer Favorite</span>
+              </div>
+              <p class="menu-desc">
+                Rich chocolate cake with a molten center, served warm with
+                vanilla ice cream.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">420 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cheesecake -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1519676867240-f03562e64548?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Cheesecake"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">New York Cheesecake</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">16,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag new">New</span>
+              </div>
+              <p class="menu-desc">
+                Creamy, rich cheesecake with a buttery graham cracker crust and
+                berry compote.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">480 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tiramisu -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1623334044303-241021148842?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Tiramisu"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Tiramisu</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">15,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag popular">Coffee-infused</span>
+              </div>
+              <p class="menu-desc">
+                Classic Italian dessert with layers of coffee-soaked ladyfingers
+                and mascarpone cream.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">350 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- More Desserts -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Chocolate Brownie"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Chocolate Brownie</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">7,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Warm Serve</span>
+                <span class="menu-tag popular">Chocolate Lover's Pick</span>
+              </div>
+              <p class="menu-desc">
+                Rich, fudgy chocolate brownie with walnuts, served warm with
+                vanilla ice cream.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">320 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/imad-786-yrpALsFWiaM-unsplash.jpg"
+                alt="Fruit Tart"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Mixed Fruit Tart</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">14,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Fresh Fruits</span>
+                <span class="menu-tag new">Seasonal</span>
+              </div>
+              <p class="menu-desc">
+                Buttery pastry crust filled with vanilla custard and fresh
+                seasonal fruits.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">280 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1547414368-ac947d00b91d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Carrot Cake"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Carrot Cake</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">12,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Cream Cheese Frosting</span>
+                <span class="menu-tag">With Walnuts</span>
+              </div>
+              <p class="menu-desc">
+                Moist carrot cake with cream cheese frosting, walnuts, and a
+                hint of cinnamon.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">380 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/tonia-kraakman-0JRewdCAYlw-unsplash.jpg"
+                alt="Baklava"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Baklava</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">9,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Middle Eastern</span>
+                <span class="menu-tag new">Traditional</span>
+              </div>
+              <p class="menu-desc">
+                Layers of flaky phyllo pastry filled with chopped nuts and
+                sweetened with honey syrup.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">350 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/kateryna-hliznitsova-WV7h7Si20W0-unsplash.jpg"
+                alt="Creme Brûlée"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Crème Brûlée</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">15,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">French Classic</span>
+                <span class="menu-tag hot">Caramelized Top</span>
+              </div>
+              <p class="menu-desc">
+                Rich vanilla custard with a perfectly caramelized sugar crust,
+                served chilled.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">420 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Apple Pie"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Apple Pie</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">11,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Warm Serve</span>
+                <span class="menu-tag popular">Classic</span>
+              </div>
+              <p class="menu-desc">
+                Homemade apple pie with cinnamon-spiced apples in a flaky butter
+                crust.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">310 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Panna Cotta"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Vanilla Panna Cotta</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">13,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Italian</span>
+                <span class="menu-tag">Silky Smooth</span>
+              </div>
+              <p class="menu-desc">
+                Silky smooth Italian dessert with vanilla and cream, served with
+                berry coulis.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">290 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Cookies"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Cookie Platter (6 pieces)</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">12,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Assorted</span>
+                <span class="menu-tag popular">Sharing Size</span>
+              </div>
+              <p class="menu-desc">
+                Selection of 6 freshly baked cookies: chocolate chip, oatmeal
+                raisin, and sugar cookies.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">180 cal each</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/caitlyn-de-wild-jyeJVxCTUgI-unsplash.jpg"
+                alt="Red Velvet Cake"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Red Velvet Cake</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">16,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag new">Special</span>
+                <span class="menu-tag">Cream Cheese</span>
+              </div>
+              <p class="menu-desc">
+                Velvety red cake with layers of cream cheese frosting, perfect
+                for celebrations.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">450 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/rob-wicks-qRseM5JoP-A-unsplash.jpg"
+                alt="Mango Pudding"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Mango Pudding</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">10,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Tropical</span>
+                <span class="menu-tag">Seasonal</span>
+              </div>
+              <p class="menu-desc">
+                Refreshing mango pudding made with fresh mango pulp, served
+                chilled with mint garnish.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">220 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra Menu Section -->
+    <section class="menu-section" id="extras">
+      <div class="container">
+        <div class="section-title">
+          <h2>Extra Menu</h2>
+          <p class="section-subtitle">Extra Menu Items</p>
+        </div>
+        <p class="section-subtitle">
+          More than just coffee! Explore our selection of food, drinks, and
+          other beverages.
+        </p>
+
+        <div class="menu-grid">
+          <!-- Fresh Juice -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/mateusz-feliksik-TmOGarNOGFs-unsplash.jpg"
+                alt="Fresh Juice"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Fresh Orange Juice</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">7,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Freshly Squeezed</span>
+                <span class="menu-tag">Vitamin C Boost</span>
+              </div>
+              <p class="menu-desc">
+                Made fresh daily from premium oranges. No added sugar or
+                preservatives.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">110 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soda -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Soda"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Artisanal Soda</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">6,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Craft</span>
+                <span class="menu-tag new">New Flavors</span>
+              </div>
+              <p class="menu-desc">
+                Handcrafted soda in unique flavors: lavender lemon, ginger beer,
+                or cherry vanilla.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">140 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sandwich -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/suea-sivilaisith-foHj73zCV3Y-unsplash.jpg"
+                alt="Sandwich"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Turkey & Avocado Sandwich</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">18,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Fresh</span>
+                <span class="menu-tag">Hearty</span>
+              </div>
+              <p class="menu-desc">
+                Sliced turkey, avocado, lettuce, tomato, and mayo on whole grain
+                bread.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">420 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add this to your existing Extra Menu section after the Berry Blast Smoothie -->
+
+          <!-- Additional Drinks -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/caglar-araz-n_tX6yYBVjc-unsplash.jpg"
+                alt="Passion Fruit Juice"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Passion Fruit Juice</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">8,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Freshly Squeezed</span>
+                <span class="menu-tag">Tropical</span>
+              </div>
+              <p class="menu-desc">
+                Fresh passion fruit juice with a perfect balance of sweet and
+                tart flavors.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">120 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/yesmore-content-yB0Bm2QqChQ-unsplash.jpg"
+                alt="Pineapple Juice"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Fresh Pineapple Juice</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">7,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Vitamin C Rich</span>
+                <span class="menu-tag">No Sugar Added</span>
+              </div>
+              <p class="menu-desc">
+                Sweet and refreshing pineapple juice made from fresh pineapples.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">130 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img src="image/julia-zyablova-KlVIYmGVRQ8-unsplash.jpg" />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Mango Juice</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">8,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Seasonal</span>
+                <span class="menu-tag">Sweet</span>
+              </div>
+              <p class="menu-desc">
+                Rich and creamy mango juice made from ripe mangoes, served
+                chilled.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">150 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/imad-786-uu5N5FYUcOA-unsplash (1).jpg"
+                alt="Avocado Juice"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Avocado Juice</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">9,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Creamy</span>
+                <span class="menu-tag">Healthy Fats</span>
+              </div>
+              <p class="menu-desc">
+                Creamy avocado blended with milk and a touch of honey, served
+                cold.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">210 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Sodas -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/dushyant-kumar-lRQGC0aIm3g-unsplash.jpg"
+                alt="Ginger Beer"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Homemade Ginger Beer</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">6,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Spicy</span>
+                <span class="menu-tag">House Specialty</span>
+              </div>
+              <p class="menu-desc">
+                Our signature ginger beer with a spicy kick, brewed in-house
+                with fresh ginger.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">180 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/mikey-harris-6ioQf9wTEbs-unsplash.jpg"
+                alt="Lemon Soda"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Sparkling Lemon Soda</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">5,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Refreshing</span>
+                <span class="menu-tag">Sparkling</span>
+              </div>
+              <p class="menu-desc">
+                Fresh lemon juice mixed with sparkling water and a hint of mint.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">90 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Food Items -->
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/shuvro-mojumder-1uTFFf8lYzM-unsplash.jpg"
+                alt="Club Sandwich"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Club Sandwich</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">18,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Triple Decker</span>
+                <span class="menu-tag popular">Customer Favorite</span>
+              </div>
+              <p class="menu-desc">
+                Triple decker sandwich with turkey, bacon, lettuce, tomato, and
+                mayo on toasted bread.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">520 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                alt="Caesar Salad"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Chicken Caesar Salad</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">16,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Fresh</span>
+                <span class="menu-tag">Protein Rich</span>
+              </div>
+              <p class="menu-desc">
+                Crisp romaine lettuce with grilled chicken, parmesan, croutons,
+                and Caesar dressing.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">380 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/jimi-filipovski-sHG1dCUXgPY-unsplash.jpg"
+                alt="Vegetable Wrap"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Vegetable Wrap</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">14,000</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag vegan">Vegan</span>
+                <span class="menu-tag">Healthy</span>
+              </div>
+              <p class="menu-desc">
+                Grilled vegetables with hummus and greens wrapped in a whole
+                wheat tortilla.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">320 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/iStock-1325964435-Quesadillas-mushrooms-4.jpg"
+                alt="Mushroom Quesadilla"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Mushroom Quesadilla</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">15,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag">Vegetarian</span>
+                <span class="menu-tag hot">Hot Serve</span>
+              </div>
+              <p class="menu-desc">
+                Grilled tortilla filled with sautéed mushrooms, melted cheese,
+                and spices.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">410 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/fatane-rahimi-hU0GEAYbrW4-unsplash.jpg"
+                alt="Fruit Platter"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Fresh Fruit Platter</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">12,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag vegan">Vegan</span>
+                <span class="menu-tag">Seasonal Fruits</span>
+              </div>
+              <p class="menu-desc">
+                Assorted fresh seasonal fruits beautifully arranged on a
+                platter.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">180 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="image/henry-perks-Noh1vJJ4uTU-unsplash.jpg"
+                alt="French Fries"
+              />
+            </div>
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3 class="menu-name">Crispy French Fries</h3>
+                <div class="menu-price">
+                  <span class="currency-symbol">TZS</span>
+                  <span class="price-amount">9,500</span>
+                </div>
+              </div>
+              <div class="menu-tags">
+                <span class="menu-tag hot">Hot & Crispy</span>
+                <span class="menu-tag popular">Snack Favorite</span>
+              </div>
+              <p class="menu-desc">
+                Golden crispy french fries served with ketchup and mayonnaise.
+              </p>
+
+              <div class="menu-footer">
+                <span class="menu-calories">365 cal</span>
+                <button class="add-to-cart">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Unko Koffee</h3>
+            <p>
+              Premium coffee experience since 2015. We're passionate about
+              bringing you the finest coffee from around the world.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Newsletter</h3>
+            <p>Subscribe to get special offers and brewing tips.</p>
+            <form>
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your Email"
+                />
+              </div>
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2026 Unko Koffee. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Link to external JavaScript -->
+    <script src="menu.js"></script>
+  </body>
+</html>
